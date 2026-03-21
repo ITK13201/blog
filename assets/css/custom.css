@@ -14,21 +14,26 @@ html.dark body {
   background-position: center;
 }
 
+/* スティッキーヘッダー */
+.main-menu {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
 /* コンテンツエリアに半透明背景を追加して可読性を向上 */
 main,
-header,
+.main-menu,
 footer {
   backdrop-filter: blur(2px);
 }
 
-/* 記事カード */
-article,
-.prose {
+/* 記事カード（ホームページタイトルの article.prose を除外） */
+article:not(.prose) {
   background-color: rgba(255, 255, 255, 0.75);
   border-radius: 0.5rem;
 }
 
-html.dark article,
-html.dark .prose {
+html.dark article:not(.prose) {
   background-color: rgba(20, 20, 20, 0.75);
 }

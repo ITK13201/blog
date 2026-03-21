@@ -13,7 +13,9 @@ enableCodeCopy = true
 # ホームページ
 [homepage]
   layout = "page"
-  showRecent = false
+  showRecent = true
+  showRecentItems = 10
+  cardView = true
 
 # 記事設定
 [article]
