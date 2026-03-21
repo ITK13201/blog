@@ -1,4 +1,4 @@
 ---
 title: "ITK's Blog"
-description: "ITKのブログ"
+description: "ITK's personal blog about technology and more."
 ---
