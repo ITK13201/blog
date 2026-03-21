@@ -1,0 +1,50 @@
+colorScheme = "blowfish"
+defaultAppearance = "dark"
+autoSwitchAppearance = true
+
+enableSearch = true
+enableCodeCopy = true
+
+# ホームページ
+[homepage]
+  layout = "page"
+  showRecent = false
+
+# 記事設定
+[article]
+  showDate = true
+  showViews = false
+  showLikes = false
+  showDateUpdated = false
+  showAuthor = true
+  showReadingTime = true
+  showWordCount = false
+  showTableOfContents = true
+  showTaxonomies = true
+  showEdit = false
+  showPagination = true
+  showBreadcrumbs = false
+
+# 一覧ページ設定
+[list]
+  showCards = true
+  groupByYear = true
+  cardView = true
+
+# タクソノミーページ（/tags/, /categories/ の一覧）
+[taxonomy]
+  showTermCount = true
+  cardView = true
+
+# タームページ（/tags/hugo/ など個別タグ）
+[term]
+  groupByYear = false
+  cardView = true
+
+# フッター
+[footer]
+  showScrollToTop = true
+
+# サイトマップ
+[sitemap]
+  excludedKinds = []

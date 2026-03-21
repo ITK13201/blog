@@ -1,0 +1,12 @@
+baseURL = "https://blog.i-tk.dev/"
+title = "ITK's Blog"
+defaultContentLanguage = "ja"
+enableRobotsTXT = true
+paginate = 10
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]

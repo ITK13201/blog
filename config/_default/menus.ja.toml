@@ -1,0 +1,23 @@
+[[main]]
+  name = "Posts"
+  pageRef = "posts"
+  weight = 10
+
+[[main]]
+  name = "Categories"
+  pageRef = "categories"
+  weight = 20
+
+[[main]]
+  name = "Tags"
+  pageRef = "tags"
+  weight = 30
+
+[[main]]
+  name = "Portfolio"
+  url = "https://www.i-tk.dev"
+  weight = 40
+  [main.params]
+    icon = "link"
+    showExternalLink = true
+    target = "_blank"
