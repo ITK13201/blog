@@ -5,11 +5,6 @@ autoSwitchAppearance = true
 enableSearch = true
 enableCodeCopy = true
 
-# Google Analytics
-[analytics]
-  [analytics.google]
-    id = "G-E9BRVGGDQN"
-
 # ホームページ
 [homepage]
   layout = "page"

@@ -8,5 +8,9 @@ paginate = 10
   tag = "tags"
   category = "categories"
 
+[services]
+  [services.googleAnalytics]
+    id = "G-E9BRVGGDQN"
+
 [outputs]
   home = ["HTML", "RSS", "JSON"]
