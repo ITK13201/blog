@@ -29,3 +29,6 @@ Deployed to [Cloudflare Pages](https://pages.cloudflare.com/) automatically on p
 | Build command | `hugo --minify` |
 | Output directory | `public` |
 | `HUGO_VERSION` | `0.157.0` |
+| `HUGO_ENV` | `production` |
+
+> **Note:** `HUGO_ENV=production` を設定しないと Google Analytics タグが出力されません。

@@ -65,4 +65,6 @@ externalUrl: "https://..."
 Cloudflare Pages で自動デプロイ。設定値：
 - Build command: `hugo --minify`
 - Output directory: `public`
-- 環境変数: `HUGO_VERSION=0.157.0`
+- 環境変数: `HUGO_VERSION=0.157.0`、`HUGO_ENV=production`
+
+> `HUGO_ENV=production` を設定しないと Google Analytics タグが HTML に出力されない。
